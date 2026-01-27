@@ -12,14 +12,13 @@ const TAB_DATA = [
     id: "skills",
     content: (
       <ul className="list-disc pl-2">
-        <li>C/C++</li>
+        <li>C / C++</li>
         <li>Java</li>
-        <li>HTML/CSS</li>
-        <li>JavaScript</li>
+        <li>SQL</li>
+        <li>SAP ABAP S/4 HANA</li>
+        <li>HTML / CSS / JavaScript</li>
         <li>React Js</li>
-        <li>Next Js</li>
         <li>TypeScript</li>
-        <li>Python</li>
       </ul>
     ),
   },
@@ -28,8 +27,9 @@ const TAB_DATA = [
     id: "education",
     content: (
       <ul className="list-disc pl-2">
-        <li>B Tech in Galgotias College</li>
-        <li>12th from Heera Lal Public School</li>
+        <li>B Tech : Galgotias College Of Engg & Technology (2021-2025)</li>
+        <li>12th : Heera Lal Public School (2021)</li>
+        <li>10th : St Columbus School (2019)</li>
       </ul>
     ),
   },
@@ -80,10 +80,10 @@ const TAB_DATA = [
         </li>
         <li>
           <a
-            target="_blank"
+            target="_blank" 
             href="https://drive.google.com/file/d/1J0W7wcsDwUk1YXTNvn4WE2uJYnhKYLLk/view?usp=drive_link"
           >
-            Certificate in CodeKaze&apos;24{" "}{"("}Coding Ninjas{")"}
+            Certificate in CodeKaze&apos;24 {"("}Coding Ninjas{")"}
           </a>
         </li>
       </ul>
@@ -130,11 +130,14 @@ const AboutSection = () => {
           <h2 className="text-4xl text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-blue-600 font-bold mb-4">
             About Me
           </h2>
-          <p className="text-base lg:text-lg">
-            Hello, I&apos;m Ashish! With { x } years of experience in DSA and Frontend
-            Development, I excel in C++, JavaScript, React.js, and ML in Python.
-            Passionate about problem-solving, I&apos;m committed to continuous
-            learning and delivering impactful results.
+          <p className="text-base lg:text-[1.05rem]">
+            Hello, I&apos;m Ashish! I completed my B.Tech in 2025 after starting
+            my journey in 2021, building a strong foundation in Data Structures
+            & Algorithms along with enterprise development using SAP ABAP on
+            S/4HANA. I specialize in ABAP, CDS Views, OData services, and
+            backend-oriented problem-solving. Passionate about solving
+            real-world business problems, I&apos;m committed to continuous
+            learning and delivering impactful, scalable solutions.
           </p>
           <div className="flex flex-row justify-start mt-8">
             <TabButton
@@ -159,7 +162,7 @@ const AboutSection = () => {
               Certifications{" "}
             </TabButton>
           </div>
-          <div className="mt-8">
+          <div className="mt-6">
             {TAB_DATA.find((t) => t.id === tab).content}
           </div>
         </div>

@@ -4,7 +4,7 @@ import Image from "next/image";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import Resume from "../../../public/resume.pdf"
+import Resume from "../../../public/resume.pdf";
 
 const HeroSection = () => {
   return (
@@ -22,15 +22,15 @@ const HeroSection = () => {
             </span>
             <br></br>
             <TypeAnimation
-              className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-100 to-yellow-300"
+              className="text-transparent text-center bg-clip-text bg-gradient-to-r from-yellow-100 to-yellow-300"
               sequence={[
                 "Ashish",
                 1000,
                 "Web Developer",
                 1000,
-                "Programmer",
+                "S.A.P ABAP Developer",
                 1000,
-                "ML Engineer",
+                "Programmer",
                 1000,
               ]}
               wrapper="span"
@@ -39,7 +39,8 @@ const HeroSection = () => {
             />
           </h1>
           <p className="text-[#ADB7BE] text-base sm:text-lg mb-6 lg:text-xl">
-          I&apos;m a 4th year undergrad and very skillful front-end developer and passionate in problem solving.
+            B.Tech graduate with hands-on expertise in SAP ABAP S/4HANA and a
+            passion for problem solving.
           </p>
           <div>
             <Link
