@@ -6,6 +6,16 @@ import { motion, useInView } from "framer-motion";
 
 const projectsData = [
   {
+    id: -2,
+    title: "Digital Wallet",
+    description:
+      "A backend application for managing digital bank transactions using Java, Spring Boot, PostgreSQL.",
+    image: "/images/projects/digi_wallet.png",
+    tag: ["All", "Web"],
+    gitUrl: "https://github.com/AashishKr27/Digital_Wallet",
+    previewUrl: "https://github.com/AashishKr27/Digital_Wallet",
+  },
+  {
     id: -1,
     title: "StoreIt",
     description:

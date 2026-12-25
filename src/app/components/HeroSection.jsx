@@ -4,7 +4,7 @@ import Image from "next/image";
 import { TypeAnimation } from "react-type-animation";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import Resume from "../../../public/resume.pdf";
+import Resume from "../../../public/resume.pdf"
 
 const HeroSection = () => {
   return (
@@ -26,9 +26,7 @@ const HeroSection = () => {
               sequence={[
                 "Ashish",
                 1000,
-                "Web Developer",
-                1000,
-                "S.A.P ABAP Developer",
+                "Backend Developer",
                 1000,
                 "Programmer",
                 1000,
@@ -39,7 +37,7 @@ const HeroSection = () => {
             />
           </h1>
           <p className="text-[#ADB7BE] text-base sm:text-lg mb-6 lg:text-xl">
-            B.Tech graduate with hands-on expertise in SAP ABAP S/4HANA and a
+            I&apos;m a B.Tech graduate with hands-on expertise in Java, SQL, SqpingBoot and a
             passion for problem solving.
           </p>
           <div>
@@ -68,7 +66,7 @@ const HeroSection = () => {
         >
           <div className="rounded-full bg-[#181818] w-[250px] h-[250px] lg:w-[400px] lg:h-[400px] relative">
             <Image
-              src="/images/hero-image.jpeg"
+              src="/images/hero-image.jpg"
               alt="hero image"
               className="absolute rounded-full transform -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
               width={300}

@@ -1,13 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
-import React, { useState } from "react";
-import GithubIcon from "../../../public/github-icon.svg";
-import LinkedinIcon from "../../../public/linkedin-icon.svg";
+import React from "react";
 import { cibInstagram, cibLeetcode, cibGithub, cibLinkedin } from "@coreui/icons";
 import CIcon from "@coreui/icons-react";
 import Link from "next/link";
-import gfg from "../../../public/gfg.svg";
-import codechef from "../../../public/codechef.svg";
 
 import Image from "next/image";
 
@@ -28,67 +24,35 @@ const EmailSection = () => {
           open. Whether you have a question or just want to say hi, I&apos;ll
           try my best to get back to you!
         </p>
-        <div className="socials border sm:px-4 rounded-xl w-[100%] flex flex-row md:gap-6 sm:gap-10 gap-4 justify-center items-center">
+        <div className="socials rounded-xl w-[100%] h-[20%] md:h-[40%] flex flex-row justify-center items-center">
           <Link
-            className="transition-all duration-500 hover:scale-125"
+            className="transition-all duration-500 hover:scale-125 w-[60%]"
             target="_blank"
             href="https://github.com/AashishKr27"
           >
             <CIcon
-              className="invert lg:w-[2.7em] lg:h-[2.7em] w-[1.7em] h-[1.7em] mt-1"
+              className="invert lg:w-[2.7em] lg:h-[2.7em] w-[2.4em] h-[2.4em] mt-1"
               icon={cibGithub}
             />
           </Link>
           <Link
-            className="transition-all duration-500 hover:scale-125"
+            className="transition-all duration-500 hover:scale-125 w-[60%]"
             target="_blank"
             href="https://leetcode.com/AshishKr27"
           >
             <CIcon
-              className="invert lg:w-[2.7em] lg:h-[2.7em] w-[1.7em] h-[1.7em] mt-1"
+              className="invert lg:w-[2.7em] lg:h-[2.7em] w-[2.4em] h-[2.4em] mt-1"
               icon={cibLeetcode}
             />
           </Link>
           <Link
-            className="transition-all duration-500 hover:scale-125"
+            className="transition-all duration-500 hover:scale-125 w-[60%]"
             target="_blank"
             href="https://www.linkedin.com/in/ashish-kumar-3a692b2b4/"
           >
             <CIcon
-              className="invert lg:w-[2.7em] lg:h-[2.7em] w-[1.7em] h-[1.7em] mt-1"
+              className="invert lg:w-[2.7em] lg:h-[2.7em] w-[2.4em] h-[2.4em] mt-1"
               icon={cibLinkedin}
-            />
-          </Link>
-          <Link
-            className="transition-all duration-500 hover:scale-125"
-            target="_blank"
-            href="https://www.codechef.com/users/ashish_kr_27"
-          >
-            <Image
-              src={codechef}
-              className="invert w-[3em] h-[2.7em]"
-              alt="Linkedin Icon"
-            />
-          </Link>
-          <Link
-            className="transition-all duration-500 hover:scale-125"
-            target="_blank"
-            href="https://www.instagram.com/kumar_ashish_sa.27//"
-          >
-            <CIcon
-              className="invert lg:w-[2.7em] lg:h-[2.7em] w-[1.7em] h-[1.7em] mt-1"
-              icon={cibInstagram}
-            />
-          </Link>
-          <Link
-            className="transition-all duration-500 hover:scale-125"
-            target="_blank"
-            href="https://www.geeksforgeeks.org/user/fiitjeeashishkumar/"
-          >
-            <Image
-              className="invert w-[2em] h-[5em]"
-              src={gfg}
-              alt="GFG Icon"
             />
           </Link>
         </div>

@@ -15,10 +15,10 @@ const TAB_DATA = [
         <li>C / C++</li>
         <li>Java</li>
         <li>SQL</li>
+        <li>SpringBoot</li>
         <li>SAP ABAP S/4 HANA</li>
         <li>HTML / CSS / JavaScript</li>
         <li>React Js</li>
-        <li>TypeScript</li>
       </ul>
     ),
   },
@@ -131,13 +131,7 @@ const AboutSection = () => {
             About Me
           </h2>
           <p className="text-base lg:text-[1.05rem]">
-            Hello, I&apos;m Ashish! I completed my B.Tech in 2025 after starting
-            my journey in 2021, building a strong foundation in Data Structures
-            & Algorithms along with enterprise development using SAP ABAP on
-            S/4HANA. I specialize in ABAP, CDS Views, OData services, and
-            backend-oriented problem-solving. Passionate about solving
-            real-world business problems, I&apos;m committed to continuous
-            learning and delivering impactful, scalable solutions.
+            Hello, I&apos;m Ashish! I completed my B.Tech in 2025 after starting my journey in 2021,building a strong foundation in Data Structures & Algorithms using C++, alongside backend development using Java and Spring Boot. I specialize in Java, Spring Boot, REST APIs, and backend-oriented problem-solving, with additional experience in SAP ABAP on S/4HANA, CDS Views, and OData services. Passionate about solving real-world business problems, I&apos;m committed to continuous learning and building impactful, scalable applications.
           </p>
           <div className="flex flex-row justify-start mt-8">
             <TabButton
